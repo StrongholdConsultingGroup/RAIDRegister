@@ -60,4 +60,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 
 | Version | Date | Notes |
 |---|---|---|
-| 43 | December 2026 | First public release: Assumption and Dependency types, "Show on status report?" column, colour-coded columns, heading notes, colour scheme, ReadMe |
+| 2.0 | December 2026 | First public release: Assumption and Dependency types, "Show on status report?" column, colour-coded columns, heading notes, colour scheme, ReadMe |
+| 2.1 | December 2026 | More colour choices in the colour scheme; removed the Theme Accent option (Excel blocks theme colour changes while tabs are protected). |
