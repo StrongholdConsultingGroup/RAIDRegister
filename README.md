@@ -12,10 +12,10 @@ No macros, works for any industry, and licensed under CC BY 4.0: free to use and
 
 | File | What it is |
 |---|---|
-| `RAID_Register_BLANK.xlsx` | Empty register: start here |
-| `RAID_Register_EXAMPLE.xlsx` | The same file filled with a fictional ERP program, to explore |
+| [`RAID_Register_BLANK.xlsx`](https://github.com/StrongholdConsultingGroup/raidregister/raw/main/RAID_Register_BLANK.xlsx) | Empty register: start here |
+| [`RAID_Register_EXAMPLE.xlsx`](https://github.com/StrongholdConsultingGroup/raidregister/raw/main/RAID_Register_EXAMPLE.xlsx) | The same file filled with a fictional ERP program, to explore |
 
-Download them from the **[latest release](../../releases/latest)**.
+Click a file name to download it. These links always give the newest version.
 
 ---
 
