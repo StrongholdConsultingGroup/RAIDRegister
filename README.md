@@ -1,5 +1,7 @@
 # RAID Register (Excel)
 
+**Current version:** 2.3 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Free Excel register for a program or project's **Risks, Assumptions, Issues and Dependencies**, plus **Actions and Decisions**, from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**.
 
 Every item is scored, risks are plotted on a 5×5 heat map, the top items are ranked on summaries and a dashboard, and period-by-period history shows trends.
@@ -63,3 +65,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 2.2 | December 2026 | Risk Issue Entry reorganized: Title, Show on Heat Map? and Show on status report? now sit together at the left; dates moved after Short Description; ID to Title frozen while you scroll across. New colours. |
 | 2.0 | December 2026 | First public release: Assumption and Dependency types, "Show on status report?" column, colour-coded columns, heading notes, colour scheme, ReadMe |
 | 2.1 | December 2026 | More colour choices in the colour scheme; removed the Theme Accent option (Excel blocks theme colour changes while tabs are protected). |
+
+| 2.3 | 2026-12-17 | New colours and VERSION section on the ReadMe. |
